@@ -1,3 +1,7 @@
 module github.com/elazarl/goproxy
 
-require github.com/elazarl/goproxy/ext v0.0.0-20190711103511-473e67f1d7d2
+go 1.20
+
+require golang.org/x/net v0.33.0
+
+require golang.org/x/text v0.21.0 // indirect
